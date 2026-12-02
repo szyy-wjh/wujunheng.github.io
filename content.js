@@ -7,7 +7,7 @@ const portfolio = {
   summary: "用代码把开放数据变成可理解的信息。我专注网页采集、数据清洗与自动化流程。",
   status: "持续充电中",
   location: "中国 · 厦门",
-  email: "kaiyang@example.com",
+  email: "shizhiyueyu@qq.com",
   github: "https://github.com/szyy-wjh/wujunheng.github.io",
   csdn: "https://blog.csdn.net/2601_97585302?spm=1010.2135.3001.5343",
   gitee: "https://gitee.com/wujunhengszyy/szyy.git",
